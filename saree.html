@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Indian Saree Collection</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      margin: 0;
+      padding: 0;
+      background-color: #F5F5DC;
+      color: #4B382B;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    .section {
+      margin-bottom: 50px;
+      padding: 40px 0;
+      border-bottom: 1px solid #C0C0C0;
+    }
+    .section-heading {
+      text-align: center;
+      font-size: 2.5em;
+      font-weight: bold;
+      color: #8B4513;
+      margin-bottom: 10px;
+    }
+    .section-description {
+      text-align: center;
+      font-style: italic;
+      color: #696969;
+      max-width: 800px;
+      margin: 0 auto 40px;
+      line-height: 1.6;
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    .product-card {
+      background-color: #fff;
+      border: 1px solid #E0E0E0;
+      border-radius: 5px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+    .product-image {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+    .product-info {
+      padding: 20px;
+      text-align: center;
+    }
+    .product-name {
+      font-size: 1.2em;
+      margin: 0 0 10px;
+      color: #4B382B;
+    }
+    .product-price {
+      font-size: 1.1em;
+      color: #8B4513;
+      font-weight: bold;
+      margin: 0 0 15px;
+    }
+    .product-button {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #8B4513;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+    .product-button:hover {
+      background-color: #A0522D;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Mysore Section -->
+  <div class="section">
+    <h2 class="section-heading">Mysore Silk Sarees: The Royal Weave</h2>
+    <p class="section-description">
+      Mysore silk sarees are celebrated for their pure silk quality and soft, luxurious texture.
+    </p>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="images/ClassicGolden.jpg" alt="Classic Gold Zari Mysore Silk" class="product-image">
+        <div class="product-info">
+          <h3 class="product-name">Classic Gold Zari Mysore Silk</h3>
+          <p class="product-price">₹15,000</p>
+          <a href="#" class="product-button">View Details</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/redruby.jpg" alt="Ruby Red Mysore Silk" class="product-image">
+        <div class="product-info">
+          <h3 class="product-name">Ruby Red Mysore Silk</h3>
+          <p class="product-price">₹14,800</p>
+          <a href="#" class="product-button">View Details</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/ForestGreenMysoreSilk.jpg" alt="Forest Green Mysore Silk" class="product-image">
+        <div class="product-info">
+          <h3 class="product-name">Forest Green Mysore Silk</h3>
+          <p class="product-price">₹15,200</p>
+          <a href="#" class="product-button">View Details</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/SapphireBlueMysoreSilk.jpg" alt="Sapphire Blue Mysore Silk" class="product-image">
+        <div class="product-info">
+          <h3 class="product-name">Sapphire Blue Mysore Silk</h3>
+          <p class="product-price">₹15,500</p>
+          <a href="#" class="product-button">View Details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kanchipuram Section -->
+  <div class="section">
+    <h2 class="section-heading">Kanchipuram Sarees: Woven Stories</h2>
+    <p class="section-description">From the temple town of Kanchipuram...</p>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="images/TempleMotifKanchipuram.jpg" class="product-image">
+        <div class="product-info">
+          <h3 class="product-name">Temple Motif Kanchipuram</h3>
+          <p class="product-price">₹22,000</p>
+          <a href="#" class="product-button">View Details</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/PurpleGrandeurKanchipuram.jpg" class="product-image">
+        <div class="product-info">
+          <h3 class="product-name">Purple Grandeur Kanchipuram</h3>
+          <p class="product-price">₹22,500</p>
+          <a href="#" class="product-button">View Details</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/EarthTonesKanchipuram.jpg" class="product-image">
+        <div class="product-info">
+          <h3 class="product-name">Earth Tones Kanchipuram</h3>
+          <p class="product-price">₹999</p>
+          <a href="#" class="product-button">View Details</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/Pink&SilverKanchipuram.jpg" class="product-image">
+        <div class="product-info">
+          <h3 class="product-name">Pink & Silver Kanchipuram</h3>
+          <p class="product-price">₹23,000</p>
+          <a href="#" class="product-button">View Details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Banarasi Section -->
+  <div class="section">
+    <h2 class="section-heading">Banarasi Sarees: The Brocade of Royalty</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="images/Maroon&GoldBanarasiBrocade.jpg" class="product-image">
+        <div class="product-info">
+          <h3 class="product-name">Maroon & Gold Banarasi Brocade</h3>
+          <p class="product-price">₹18,000</p>
+          <a href="#" class="product-button">View Details</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/FloralPatternBanarasi.jpg" class="product-image">
+        <div class="product-info">
+          <h3 class="product-name">Floral Pattern Banarasi</h3>
+          <p class="product-price">₹18,500</p>
+          <a href="#" class="product-button">View Details</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/BlackEleganceBanarasi.jpg" class="product-image">
+        <div class="product-info">
+          <h3 class="product-name">Black Elegance Banarasi</h3>
+          <p class="product-price">₹19,000</p>
+          <a href="#" class="product-button">View Details</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/PeacockMotifBanarasi.jpg" class="product-image">
+        <div class="product-info">
+          <h3 class="product-name">Peacock Motif Banarasi</h3>
+          <p class="product-price">₹18,200</p>
+          <a href="#" class="product-button">View Details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Paithani Section -->
+  <div class="section">
+    <h2 class="section-heading">Paithani Sarees: A Tapestry of Colors</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="images/Peacock Paithani.jpg" class="product-image">
+        <div class="product-info">
+          <h3 class="product-name">Peacock Paithani</h3>
+          <p class="product-price">₹20,000</p>
+          <a href="#" class="product-button">View Details</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/Sunset Orange Paithani.jpg" class="product-image">
+        <div class="product-info">
+          <h3 class="product-name">Sunset Orange Paithani</h3>
+          <p class="product-price">₹19,800</p>
+          <a href="#" class="product-button">View Details</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/Royal Blue Paithani.jpg" class="product-image">
+        <div class="product-info">
+          <h3 class="product-name">Royal Blue Paithani</h3>
+          <p class="product-price">₹20,500</p>
+          <a href="#" class="product-button">View Details</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/Geometric Paithani.jpg" class="product-image">
+        <div class="product-info">
+          <h3 class="product-name">Geometric Paithani</h3>
+          <p class="product-price">₹21,000</p>
+          <a href="#" class="product-button">View Details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Step 1: Modal -->
+<div id="sareeModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 id="modalTitle"></h2>
+    <p id="modalDescription"></p>
+    <hr>
+    <p><strong>Seller:</strong> <span id="modalSeller"></span></p>
+    <p><strong>Contact:</strong> <span id="modalContact"></span></p>
+    <p><strong>Available At:</strong> <span id="modalLocation"></span></p>
+  </div>
+</div>
+
+<style>
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+.modal-content {
+  background: #fff;
+  margin: 10% auto;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 600px;
+  font-family: 'Georgia', serif;
+  color: #4B382B;
+}
+.close {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+  color: #A0522D;
+}
+</style>
+
+<!-- Chatbase Chatbot -->
+<script>
+(function(){
+  if(!window.chatbase || window.chatbase("getState")!=="initialized"){
+    window.chatbase=(...arguments)=>{
+      if(!window.chatbase.q){window.chatbase.q=[]}
+      window.chatbase.q.push(arguments)
+    };
+    window.chatbase=new Proxy(window.chatbase,{
+      get(target,prop){
+        if(prop==="q"){return target.q}
+        return(...args)=>target(prop,...args)
+      }
+    })
+  }
+  const onLoad=function(){
+    const script=document.createElement("script");
+    script.src="https://www.chatbase.co/embed.min.js";
+    script.id="wVOx57ntE8BaLdazA4uNb";
+    script.domain="www.chatbase.co";
+    document.body.appendChild(script)
+  };
+  if(document.readyState==="complete"){onLoad()}
+  else{window.addEventListener("load",onLoad)}
+})();
+</script>
+
+<!-- Step 2 + Step 3: Saree Data & Modal Logic -->
+<script>
+const sareeDetails = {
+  "Classic Gold Zari Mysore Silk": {
+    history: "Mysore silk sarees date back to the Wodeyar dynasty in the 18th century.",
+    seller: "Sri Krishna Silks",
+    contact: "xxxxxxxx97",
+    place: "Commercial Street, Bengaluru"
+  },
+  "Ruby Red Mysore Silk": {
+    history: "The deep red Mysore silk reflects bridal traditions in South India.",
+    seller: "Deepam Silks",
+    contact: "xxxxxxxx84",
+    place: "MG Road, Bengaluru"
+  },
+  "Forest Green Mysore Silk": {
+    history: "Green Mysore silk sarees symbolize prosperity and growth.",
+    seller: "Mysore Saree Udyog",
+    contact: "xxxxxxxx63",
+    place: "Shivajinagar, Bengaluru"
+  },
+  "Sapphire Blue Mysore Silk": {
+    history: "Blue Mysore silks were once prized for temple offerings and festive occasions.",
+    seller: "Angadi Silks",
+    contact: "xxxxxxxx55",
+    place: "MG Road, Bengaluru"
+  },
+
+  "Temple Motif Kanchipuram": {
+    history: "Kanchipuram sarees are famous for temple-inspired borders.",
+    seller: "Nalli Silks",
+    contact: "xxxxxxxx92",
+    place: "MG Road, Bengaluru"
+  },
+  "Purple Grandeur Kanchipuram": {
+    history: "Purple has long been associated with royalty in Kanchipuram weaving.",
+    seller: "Prasiddhi Silks",
+    contact: "xxxxxxxx18",
+    place: "Jayanagar, Bengaluru"
+  },
+  "Earth Tones Kanchipuram": {
+    history: "These sarees blend earthy colors with intricate weaving.",
+    seller: "Sri Kumaran Silks",
+    contact: "xxxxxxxx44",
+    place: "Commercial Street, Bengaluru"
+  },
+  "Pink & Silver Kanchipuram": {
+    history: "A rare weaving style with silver zari.",
+    seller: "Varamahalakshmi Silks",
+    contact: "xxxxxxxx67",
+    place: "MG Road, Bengaluru"
+  },
+
+  "Maroon & Gold Banarasi Brocade": {
+    history: "Banarasi sarees trace back to Mughal influence in Varanasi.",
+    seller: "Meena Bazaar",
+    contact: "xxxxxxxx29",
+    place: "MG Road, Bengaluru"
+  },
+  "Floral Pattern Banarasi": {
+    history: "The floral motifs reflect Mughal artistry.",
+    seller: "Rangoli Sarees",
+    contact: "xxxxxxxx33",
+    place: "Brigade Road, Bengaluru"
+  },
+  "Black Elegance Banarasi": {
+    history: "Black Banarasi sarees were worn by queens in royal courts.",
+    seller: "Bharat Silks",
+    contact: "xxxxxxxx22",
+    place: "MG Road, Bengaluru"
+  },
+  "Peacock Motif Banarasi": {
+    history: "The peacock motif symbolizes prosperity and beauty.",
+    seller: "Sudarshan Silks",
+    contact: "xxxxxxxx71",
+    place: "Commercial Street, Bengaluru"
+  },
+
+  "Peacock Paithani": {
+    history: "Paithanis are over 2000 years old, with iconic peacock motifs.",
+    seller: "Shanthala Silks",
+    contact: "xxxxxxxx61",
+    place: "MG Road, Bengaluru"
+  },
+  "Sunset Orange Paithani": {
+    history: "The orange reflects the Deccan sunset hues.",
+    seller: "Seema Silks",
+    contact: "xxxxxxxx42",
+    place: "Shivajinagar, Bengaluru"
+  },
+  "Royal Blue Paithani": {
+    history: "Blue Paithanis were worn by Peshwa queens.",
+    seller: "Rajkamal Sarees",
+    contact: "xxxxxxxx77",
+    place: "Shivajinagar, Bengaluru"
+  },
+  "Geometric Paithani": {
+    history: "Geometric motifs trace back to Ajanta cave paintings.",
+    seller: "Heritage Silks",
+    contact: "xxxxxxxx85",
+    place: "Brigade Road, Bengaluru"
+  }
+};
+
+// Modal logic
+document.querySelectorAll('.product-button').forEach(button => {
+  button.addEventListener('click', function(e) {
+    e.preventDefault();
+    const sareeName = this.closest('.product-info').querySelector('.product-name').innerText;
+    const details = sareeDetails[sareeName];
+
+    if (details) {
+      document.getElementById('modalTitle').innerText = sareeName;
+      document.getElementById('modalDescription').innerText = details.history;
+      document.getElementById('modalSeller').innerText = details.seller;
+      document.getElementById('modalContact').innerText = details.contact;
+      document.getElementById('modalLocation').innerText = details.place;
+    } else {
+      document.getElementById('modalTitle').innerText = sareeName;
+      document.getElementById('modalDescription').innerText = "History not available.";
+      document.getElementById('modalSeller').innerText = "Unknown";
+      document.getElementById('modalContact').innerText = "N/A";
+      document.getElementById('modalLocation').innerText = "N/A";
+    }
+
+    document.getElementById('sareeModal').style.display = 'block';
+  });
+});
+
+// Close modal
+document.querySelector('.close').onclick = function() {
+  document.getElementById('sareeModal').style.display = 'none';
+};
+window.onclick = function(event) {
+  if (event.target == document.getElementById('sareeModal')) {
+    document.getElementById('sareeModal').style.display = 'none';
+  }
+};
+</script>
+
+</body>
+</html>
